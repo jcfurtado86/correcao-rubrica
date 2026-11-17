@@ -218,3 +218,34 @@ def test_retomar_recupera_execucao_abandonada_e_ignora_duplicata(
     antes = len(DubleLLMProvider.prompts_recebidos)
     assert processar_execucao(abandonada.id) == "PULAR"
     assert len(DubleLLMProvider.prompts_recebidos) == antes
+
+
+def test_caractere_nulo_na_saida_do_modelo_nao_trava_a_execucao(
+    docente, django_capture_on_commit_callbacks, monkeypatch
+):
+    # O Gemini devolveu um \x00 numa oficina real; o PostgreSQL recusa e a execução ficava presa.
+    original = DubleLLMProvider.avaliar
+
+    def com_nulo(self, *a, **kw):
+        r = original(self, *a, **kw)
+        return type(r)(
+            # nulo literal e nulo como escape JSON, os dois casos vistos com o Gemini
+            texto=r.texto.replace("Dublê", "Dub\x00lê\\u0000"),
+            tokens_entrada=r.tokens_entrada,
+            tokens_saida=r.tokens_saida,
+            tokens_raciocinio=r.tokens_raciocinio,
+            latencia_ms=r.latencia_ms,
+        )
+
+    monkeypatch.setattr(DubleLLMProvider, "avaliar", com_nulo)
+    lote = fabricas.lote(docente)
+    from lotes.models import Resposta
+
+    Resposta.objects.create(lote=lote, codigo="R001", texto="Uma resposta qualquer com texto.")
+    rodada = _rodar(lote, docente, django_capture_on_commit_callbacks)
+    rodada.refresh_from_db()
+    execucoes = Execucao.objects.filter(rodada=rodada)
+    assert set(execucoes.values_list("status", flat=True)) == {"CONCLUIDA"}
+    for bruta, justificativa in execucoes.values_list("resposta_bruta", "justificativa"):
+        assert "\x00" not in bruta and "\x00" not in (justificativa or "")
+    assert rodada.status == Rodada.Status.CONCLUIDA

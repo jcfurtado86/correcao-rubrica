@@ -54,6 +54,7 @@ export default function Participacao() {
         <PainelDeCorrecao
           key={rid}
           criterios={criterios}
+          enunciado={estudo.enunciado}
           abrirSessao={abrirSessao}
           proximaSoAoFinalizar
           proxima={<button onClick={recarregar}>Próxima resposta</button>}

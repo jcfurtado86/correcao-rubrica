@@ -97,9 +97,10 @@ class Questionario(models.Model):
     """
 
     class Nivel(models.TextChoices):
+        SO_BASICA = "SO_BASICA", "Só educação básica"
+        BASICA_GRADUACAO = "BASICA_GRADUACAO", "Educação básica e graduação"
         SO_GRADUACAO = "SO_GRADUACAO", "Só graduação"
         GRADUACAO_POS = "GRADUACAO_POS", "Graduação e pós-graduação"
-        BASICA_GRADUACAO = "BASICA_GRADUACAO", "Educação básica e graduação"
 
     class Tempo(models.TextChoices):
         MENOS_5 = "MENOS_5", "Menos de 5 anos"

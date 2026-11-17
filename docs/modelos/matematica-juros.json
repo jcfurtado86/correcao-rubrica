@@ -1,0 +1,119 @@
+{
+  "versao_formato": 1,
+  "titulo": "Matemática: juros simples e juros compostos",
+  "descricao": "Questão: Explique a diferença entre juros simples e juros compostos e dê um exemplo numérico de cada um. Rubrica analítica com dois critérios objetivos e dois interpretativos (ensino médio).",
+  "criterios": [
+    {
+      "nome": "Conceituação",
+      "descricao": "Define corretamente juros simples e juros compostos.",
+      "peso": "1.00",
+      "tipo": "OBJETIVO",
+      "niveis": [
+        {
+          "rotulo": "Insuficiente",
+          "pontuacao": "0.00",
+          "descritor": "Não define os conceitos ou os define de forma errada (por exemplo, troca um pelo outro)."
+        },
+        {
+          "rotulo": "Parcial",
+          "pontuacao": "1.00",
+          "descritor": "Define só um dos conceitos corretamente."
+        },
+        {
+          "rotulo": "Adequado",
+          "pontuacao": "2.00",
+          "descritor": "Define os dois conceitos corretamente, com imprecisões menores."
+        },
+        {
+          "rotulo": "Excelente",
+          "pontuacao": "3.00",
+          "descritor": "Define os dois com precisão (simples: juros sempre sobre o capital inicial; compostos: juros sobre o montante acumulado, juros sobre juros)."
+        }
+      ]
+    },
+    {
+      "nome": "Distinção",
+      "descricao": "Deixa clara a diferença entre os dois regimes.",
+      "peso": "1.00",
+      "tipo": "OBJETIVO",
+      "niveis": [
+        {
+          "rotulo": "Insuficiente",
+          "pontuacao": "0.00",
+          "descritor": "Trata os dois como a mesma coisa ou aponta uma diferença errada."
+        },
+        {
+          "rotulo": "Parcial",
+          "pontuacao": "1.00",
+          "descritor": "Aponta diferença vaga ou parcialmente correta (por exemplo, \"o composto é mais alto\")."
+        },
+        {
+          "rotulo": "Adequado",
+          "pontuacao": "2.00",
+          "descritor": "Distingue pela base de cálculo (capital inicial × montante)."
+        },
+        {
+          "rotulo": "Excelente",
+          "pontuacao": "3.00",
+          "descritor": "Distingue pela base de cálculo e pelo crescimento (linear × exponencial, ou progressão aritmética × geométrica)."
+        }
+      ]
+    },
+    {
+      "nome": "Exemplificação",
+      "descricao": "Apresenta exemplos numéricos pertinentes de cada regime.",
+      "peso": "1.00",
+      "tipo": "INTERPRETATIVO",
+      "niveis": [
+        {
+          "rotulo": "Insuficiente",
+          "pontuacao": "0.00",
+          "descritor": "Não apresenta exemplos, ou os exemplos estão errados ou não correspondem aos conceitos."
+        },
+        {
+          "rotulo": "Parcial",
+          "pontuacao": "1.00",
+          "descritor": "Exemplo para só um dos regimes, ou exemplos sem cálculo numérico."
+        },
+        {
+          "rotulo": "Adequado",
+          "pontuacao": "2.00",
+          "descritor": "Exemplos numéricos para os dois, com erro de cálculo ou sem mostrar o cálculo."
+        },
+        {
+          "rotulo": "Excelente",
+          "pontuacao": "3.00",
+          "descritor": "Exemplos numéricos corretos para os dois, com o cálculo mostrado."
+        }
+      ]
+    },
+    {
+      "nome": "Clareza",
+      "descricao": "Organização e clareza da redação.",
+      "peso": "1.00",
+      "tipo": "INTERPRETATIVO",
+      "niveis": [
+        {
+          "rotulo": "Insuficiente",
+          "pontuacao": "0.00",
+          "descritor": "Texto confuso, difícil de acompanhar."
+        },
+        {
+          "rotulo": "Parcial",
+          "pontuacao": "1.00",
+          "descritor": "Ideias compreensíveis, com desorganização evidente."
+        },
+        {
+          "rotulo": "Adequado",
+          "pontuacao": "2.00",
+          "descritor": "Texto organizado, com pequenos problemas de clareza."
+        },
+        {
+          "rotulo": "Excelente",
+          "pontuacao": "3.00",
+          "descritor": "Texto claro, conciso e bem estruturado."
+        }
+      ]
+    }
+  ]
+}

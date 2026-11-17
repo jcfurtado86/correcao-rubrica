@@ -8,6 +8,7 @@ import type { Destaque } from "./destaques";
 
 type Props = {
   criterios: Criterio[];
+  enunciado?: string;
   abrirSessao: () => Promise<Sessao>;
   caminhoHistorico?: string; // ausente no estudo (participante não vê histórico)
   aoFinalizar?: () => void;
@@ -25,6 +26,7 @@ function trechosDa(s: Sugestao) {
 
 export default function PainelDeCorrecao({
   criterios,
+  enunciado,
   abrirSessao,
   caminhoHistorico,
   aoFinalizar,
@@ -145,6 +147,12 @@ export default function PainelDeCorrecao({
     <div className="grade">
       <div className="duas-colunas">
         <div style={{ position: "sticky", top: "1rem" }} className="grade">
+          {enunciado && (
+            <div className="enunciado" data-testid="enunciado">
+              <span className="suave">Questão</span>
+              <div>{enunciado}</div>
+            </div>
+          )}
           <TextoComDestaques texto={sessao.texto} destaques={destaques} />
           <p className="suave" style={{ fontSize: "0.85rem" }}>
             <kbd>↑</kbd> <kbd>↓</kbd> critério · <kbd>1</kbd>–<kbd>9</kbd> nível

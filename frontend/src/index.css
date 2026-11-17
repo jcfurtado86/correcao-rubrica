@@ -177,3 +177,6 @@ fieldset.cartao { overflow-x: auto; }
 /* Questionários do estudo (escala de 1 a 5) */
 table.likert td:not(:first-child), table.likert th:not(:first-child) { text-align: center; width: 2.75rem; }
 table.likert input[type="radio"] { width: 1.1rem; height: 1.1rem; cursor: pointer; }
+/* Enunciado da questão acima da resposta, na correção */
+.enunciado { border-left: 3px solid var(--primaria); padding: 0.5rem 0.75rem; background: var(--superficie); border-radius: 0 var(--raio) var(--raio) 0; display: grid; gap: 0.2rem; }
+.enunciado .suave { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; }

@@ -38,6 +38,7 @@ def estudo_json(estudo: Estudo, papel: str) -> dict:
         "papel": papel,
         "lote": estudo.lote_id,
         "lote_titulo": estudo.lote.titulo,
+        "enunciado": estudo.lote.enunciado,
         "rodada": estudo.rodada.numero,
         "n_participantes": estudo.participacoes.count(),
         "criado_em": estudo.criado_em,

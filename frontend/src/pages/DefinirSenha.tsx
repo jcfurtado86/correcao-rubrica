@@ -43,8 +43,8 @@ export default function DefinirSenha() {
           <h1>Definir senha</h1>
           <p className="suave">Você foi convidada(o) para um estudo de correção assistida por rubrica.</p>
           <label>
-            Nova senha
-            <input type="password" value={senha} onChange={(e) => setSenha(e.target.value)} required minLength={8} autoFocus />
+            Nova senha <span className="suave">(mínimo 6 caracteres, pode ser só números)</span>
+            <input type="password" value={senha} onChange={(e) => setSenha(e.target.value)} required minLength={6} autoFocus />
           </label>
           <label>
             Confirme a senha

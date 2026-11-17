@@ -235,6 +235,7 @@ export type EstudoResumo = {
   papel: "PESQUISADOR" | "PARTICIPANTE";
   lote: number;
   lote_titulo: string;
+  enunciado?: string;
   rodada: number;
   n_participantes: number;
 };

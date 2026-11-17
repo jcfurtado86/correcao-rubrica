@@ -27,10 +27,13 @@ export default function CartaoCriterio({ criterio, cor, sugestao, onFoco, childr
             {criterio.tipo === "OBJETIVO" ? "objetivo" : "interpretativo"}
           </span>
         </h3>
-        <span className={`selo ${sugestao.estado}`}>
-          {ROTULO_ESTADO[sugestao.estado]}
-          {sugestao.acordo && sugestao.estado !== "OCULTO" && ` ${sugestao.acordo.votos}/${sugestao.acordo.validas}`}
-        </span>
+        {/* Sem apoio: a faixa do bloco já diz a condição; o cartão não repete. */}
+        {sugestao.estado !== "OCULTO" && (
+          <span className={`selo ${sugestao.estado}`}>
+            {ROTULO_ESTADO[sugestao.estado]}
+            {sugestao.acordo && ` ${sugestao.acordo.votos}/${sugestao.acordo.validas}`}
+          </span>
+        )}
       </div>
       {convergente ? (
         <div>
@@ -44,7 +47,7 @@ export default function CartaoCriterio({ criterio, cor, sugestao, onFoco, childr
             {sugestao.justificativa}
           </p>
         </div>
-      ) : (
+      ) : sugestao.estado === "OCULTO" ? null : (
         <p className="suave" style={{ margin: 0 }}>
           {EXPLICACAO_ESTADO[sugestao.estado]}
           {sugestao.estado === "SEM_EVIDENCIA" && sugestao.justificativa ? ` ${sugestao.justificativa}` : ""}

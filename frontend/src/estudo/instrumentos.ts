@@ -7,9 +7,10 @@ export const PERFIL = [
     campo: "nivel",
     pergunta: "Nível em que leciona",
     opcoes: [
+      ["SO_BASICA", "Só educação básica"],
+      ["BASICA_GRADUACAO", "Educação básica e graduação"],
       ["SO_GRADUACAO", "Só graduação"],
       ["GRADUACAO_POS", "Graduação e pós-graduação"],
-      ["BASICA_GRADUACAO", "Educação básica e graduação"],
     ],
   },
   {

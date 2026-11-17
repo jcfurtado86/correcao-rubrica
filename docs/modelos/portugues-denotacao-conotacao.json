@@ -1,0 +1,119 @@
+{
+  "versao_formato": 1,
+  "titulo": "Português: linguagem denotativa e conotativa",
+  "descricao": "Questão: Explique a diferença entre linguagem denotativa e linguagem conotativa e dê um exemplo de frase para cada uma. Rubrica analítica com dois critérios objetivos e dois interpretativos (ensino médio).",
+  "criterios": [
+    {
+      "nome": "Conceituação",
+      "descricao": "Define corretamente linguagem denotativa e conotativa.",
+      "peso": "1.00",
+      "tipo": "OBJETIVO",
+      "niveis": [
+        {
+          "rotulo": "Insuficiente",
+          "pontuacao": "0.00",
+          "descritor": "Não define os conceitos ou os define de forma errada (por exemplo, troca um pelo outro)."
+        },
+        {
+          "rotulo": "Parcial",
+          "pontuacao": "1.00",
+          "descritor": "Define só um dos conceitos corretamente."
+        },
+        {
+          "rotulo": "Adequado",
+          "pontuacao": "2.00",
+          "descritor": "Define os dois conceitos corretamente, com imprecisões menores."
+        },
+        {
+          "rotulo": "Excelente",
+          "pontuacao": "3.00",
+          "descritor": "Define os dois com precisão (denotativa: sentido literal, objetivo, de dicionário; conotativa: sentido figurado, subjetivo, que depende do contexto)."
+        }
+      ]
+    },
+    {
+      "nome": "Distinção",
+      "descricao": "Deixa clara a diferença entre as duas.",
+      "peso": "1.00",
+      "tipo": "OBJETIVO",
+      "niveis": [
+        {
+          "rotulo": "Insuficiente",
+          "pontuacao": "0.00",
+          "descritor": "Trata as duas como a mesma coisa ou aponta uma diferença errada."
+        },
+        {
+          "rotulo": "Parcial",
+          "pontuacao": "1.00",
+          "descritor": "Aponta diferença vaga ou parcialmente correta (por exemplo, \"uma é mais bonita\")."
+        },
+        {
+          "rotulo": "Adequado",
+          "pontuacao": "2.00",
+          "descritor": "Distingue pelo sentido (literal × figurado)."
+        },
+        {
+          "rotulo": "Excelente",
+          "pontuacao": "3.00",
+          "descritor": "Distingue pelo sentido e pelo uso (informar com objetividade, como em notícias e textos científicos × expressar e criar efeito, como em literatura e publicidade)."
+        }
+      ]
+    },
+    {
+      "nome": "Exemplificação",
+      "descricao": "Apresenta frases de exemplo pertinentes para cada uma.",
+      "peso": "1.00",
+      "tipo": "INTERPRETATIVO",
+      "niveis": [
+        {
+          "rotulo": "Insuficiente",
+          "pontuacao": "0.00",
+          "descritor": "Não apresenta exemplos, ou as frases não correspondem aos conceitos."
+        },
+        {
+          "rotulo": "Parcial",
+          "pontuacao": "1.00",
+          "descritor": "Frase para só um dos conceitos, ou exemplos genéricos sem frase."
+        },
+        {
+          "rotulo": "Adequado",
+          "pontuacao": "2.00",
+          "descritor": "Frases para os dois, ao menos uma ambígua ou pouco ilustrativa."
+        },
+        {
+          "rotulo": "Excelente",
+          "pontuacao": "3.00",
+          "descritor": "Frases corretas e claramente ligadas a cada sentido."
+        }
+      ]
+    },
+    {
+      "nome": "Clareza",
+      "descricao": "Organização e clareza da redação.",
+      "peso": "1.00",
+      "tipo": "INTERPRETATIVO",
+      "niveis": [
+        {
+          "rotulo": "Insuficiente",
+          "pontuacao": "0.00",
+          "descritor": "Texto confuso, difícil de acompanhar."
+        },
+        {
+          "rotulo": "Parcial",
+          "pontuacao": "1.00",
+          "descritor": "Ideias compreensíveis, com desorganização evidente."
+        },
+        {
+          "rotulo": "Adequado",
+          "pontuacao": "2.00",
+          "descritor": "Texto organizado, com pequenos problemas de clareza."
+        },
+        {
+          "rotulo": "Excelente",
+          "pontuacao": "3.00",
+          "descritor": "Texto claro, conciso e bem estruturado."
+        }
+      ]
+    }
+  ]
+}

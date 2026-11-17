@@ -10,6 +10,7 @@ reenfileira PENDENTE e FALHOU (FR-011). Reaplicação é rodada nova (FR-022).
 """
 
 import secrets
+from dataclasses import replace
 from datetime import timedelta
 from decimal import Decimal
 
@@ -336,6 +337,10 @@ def processar_execucao(execucao_id: int, tentativa: int = 0) -> str:
         atualizar_status_rodada(rodada)
         return FALHOU
 
+    # O PostgreSQL não aceita o caractere nulo em campos de texto, e o modelo às vezes o devolve,
+    # literal ou como escape JSON (que vira nulo na justificativa depois de lido).
+    limpo = resultado.texto.replace("\x00", "").replace("\\u0000", "")
+    resultado = replace(resultado, texto=limpo)
     verificacao = validar(execucao.resposta.texto, resultado.texto, prompt.codigos(criterio))
     real = custo_usd(
         rodada.modelo,

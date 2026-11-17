@@ -5,7 +5,7 @@ import { ROTULO_STATUS, usd, type Estimativa, type Lote, type Rodada as RodadaT 
 
 export default function Rodada() {
   const { id } = useParams();
-  const [params] = useSearchParams();
+  const [params, setParams] = useSearchParams();
   const reaplicacao = params.get("reaplicacao") === "1";
   const [lote, setLote] = useState<Lote | null>(null);
   const [estimativa, setEstimativa] = useState<Estimativa | null>(null);
@@ -37,6 +37,8 @@ export default function Rodada() {
     setErro(null);
     try {
       setRodada(await chamar<RodadaT>(`/lotes/${id}/rodadas/`, { corpo: { confirmar: true, reaplicacao, teto_usd: teto } }));
+      // Sem o parâmetro, recarregar a página mostra o andamento em vez de oferecer outra reaplicação.
+      if (reaplicacao) setParams({}, { replace: true });
     } catch (e) {
       setErro(e instanceof ErroApi ? e.message : "Não foi possível iniciar.");
     }

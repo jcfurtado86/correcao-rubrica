@@ -34,6 +34,7 @@ export default function Resposta() {
       <PainelDeCorrecao
         key={rid}
         criterios={lote.criterios}
+        enunciado={lote.enunciado}
         abrirSessao={abrirSessao}
         caminhoHistorico={`/respostas/${rid}/historico/`}
         aoFinalizar={recarregar}
