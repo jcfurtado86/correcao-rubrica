@@ -106,6 +106,8 @@ Em **Estudos**, o pesquisador cria um estudo sobre um lote já pré-avaliado, co
 e-mail (cada um recebe um link para definir a senha) e inicia. O sistema divide as respostas em
 duas metades e sorteia, para cada docente, qual metade será corrigida **sem apoio** e qual **com
 apoio**, e em que ordem. Na condição sem apoio o servidor não envia nada da pré-avaliação.
+O passo a passo completo, do pesquisador e do participante, está no
+[manual do estudo](manual-estudo.md).
 
 ## Limites que você precisa conhecer
 
